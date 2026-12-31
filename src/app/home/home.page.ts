@@ -1,7 +1,13 @@
-import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { IonContent, IonItem, IonSelect, IonSelectOption } from '@ionic/angular';
+import {
+  IonContent,
+  IonItem,
+  IonSelect,
+  IonSelectOption,
+} from '@ionic/angular';
+
 import { CirculoComponent } from '../circulo/circulo.component';
 import { TrianguloComponent } from '../triangulo/triangulo.component';
 
@@ -9,11 +15,18 @@ import { TrianguloComponent } from '../triangulo/triangulo.component';
   selector: 'app-home',
   templateUrl: 'home.page.html',
   styleUrls: ['home.page.scss'],
+  standalone: true,
   imports: [
-    CommonModule, FormsModule, IonContent, IonItem, 
-    IonSelect, IonSelectOption, CirculoComponent, TrianguloComponent
+    CommonModule,
+    FormsModule,
+    IonContent,
+    IonItem,
+    IonSelect,
+    IonSelectOption,
+    CirculoComponent,
+    TrianguloComponent,
   ],
 })
 export class HomePage {
-  figuraSeleccionada: string = "";
+  figuraSeleccionada: string = '';
 }
